@@ -1,0 +1,26 @@
+{
+  "name": "bel-otomatis",
+  "version": "1.0.0",
+  "description": "",
+  "main": "sw.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rasyid2567/Bel-Otomatis.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Rasyid2567/Bel-Otomatis/issues"
+  },
+  "homepage": "https://github.com/Rasyid2567/Bel-Otomatis#readme",
+  "dependencies": {
+    "@capacitor/android": "^8.2.0",
+    "@capacitor/cli": "^7.6.0",
+    "@capacitor/core": "^8.2.0"
+  }
+}

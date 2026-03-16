@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bel Otomatis</string>
+    <string name="title_activity_main">Bel Otomatis</string>
+    <string name="package_name">com.belotomatis.app</string>
+    <string name="custom_url_scheme">com.belotomatis.app</string>
+</resources>
